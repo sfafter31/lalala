@@ -1,3 +1,10 @@
 start
 A
+<<<<<<< HEAD
 B
+=======
+C
+D
+E
+>>>>>>> feature
+O2
